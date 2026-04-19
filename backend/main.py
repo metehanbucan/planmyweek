@@ -1,8 +1,8 @@
 from fastapi import FastAPI, HTTPException
 from src.domain.entities import Activity, TimeBlock
 from src.infrastructure.repositories.in_memory_repository import InMemoryTimeBlockRepository
-from application.use_cases import AssignActivityUseCase
-from src. presentation.schemas import ActivityRequest, TimeBlockRequest
+from src.application.use_cases import AssignActivityUseCase
+from src.presentation.schemas import ActivityRequest, TimeBlockRequest
 
 
 app = FastAPI(title="Plan My Week API")
@@ -13,6 +13,7 @@ assign_activity_use_case = AssignActivityUseCase(time_block_repo)
 @app.post("/api/time-blocks", status_code=201)
 def create_time_block(request: TimeBlockRequest):
     block = TimeBlock(
+        day_of_week=request.day_of_week,
         start_time=request.start_time,
         end_time=request.end_time,
         is_fixed=request.is_fixed,
