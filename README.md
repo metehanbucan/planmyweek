@@ -4,14 +4,13 @@ A time-block based weekly planning application (work in progress).
 
 ---
 
-## 🚧 Status
+## Status
 
-This project is currently in early development.
-The backend is being built using FastAPI.
+This project is currently in early development. The backend is being built using FastAPI.
 
 ---
 
-## 🧠 About
+## About
 
 PlanMyWeek is a productivity app based on the **time-blocking method**, designed to help users plan and organize their weekly schedule.
 
@@ -23,7 +22,7 @@ The goal is to provide a seamless experience across:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Backend**
 
@@ -37,23 +36,22 @@ The goal is to provide a seamless experience across:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-```id="c1x8zt"
+```text
 planmyweek/
 └── backend/
     └── src/
-      └── application/
-      └── domain/
-    
+        ├── application/
+        └── domain/
 ```
 
 ---
 
-## ⚙️ Getting Started (Backend)
+## Getting Started (Backend)
 
-```id="g7n4qe"
-cd apps/backend
+```bash
+cd backend
 
 # create virtual environment
 python -m venv venv
@@ -68,7 +66,7 @@ uvicorn main:app --reload
 
 ---
 
-## 📌 Roadmap
+## Roadmap
 
 * [ ] Setup FastAPI project structure
 * [ ] Design PostgreSQL database schema
@@ -79,6 +77,6 @@ uvicorn main:app --reload
 
 ---
 
-## 📄 License
+## License
 
 MIT License
